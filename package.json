@@ -1,0 +1,40 @@
+{
+  "name": "fairwind-game",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vite --config vite.solo.config.ts --host 127.0.0.1",
+    "build": "npm run build:solo",
+    "build:solo": "tsc --noEmit && vite build --config vite.solo.config.ts",
+    "preview": "vite preview --config vite.solo.config.ts",
+    "preview:solo": "npm run preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test --config playwright.solo.config.ts",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx}\" \"tests/**/*.ts\" *.ts",
+    "build:cloud": "tsc --noEmit && vite build --config vite.solo.config.ts --mode cloud",
+    "db:local": "npx --yes wrangler@4.171.0 d1 migrations apply SOLO_DB --local --config wrangler.cloud.jsonc",
+    "preview:cloud": "npx --yes wrangler@4.171.0 dev --local --config wrangler.cloud.jsonc --ip 127.0.0.1 --port 4196",
+    "test:cloud": "playwright test --config playwright.cloud.config.ts",
+    "analysis:local": "npx --yes wrangler@4.171.0 d1 execute SOLO_DB --local --config wrangler.cloud.jsonc --file scripts/solo-summary.sql"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "prettier": "^3.9.10",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.2",
+    "vitest": "^4.0.8"
+  }
+}

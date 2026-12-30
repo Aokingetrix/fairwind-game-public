@@ -1,0 +1,27 @@
+{
+  "name": "fairwind-intern-local",
+  "main": "./src/worker/solo.ts",
+  "compatibility_date": "2026-11-01",
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist-cloud",
+    "run_worker_first": ["/api/*"],
+  },
+  "d1_databases": [
+    {
+      "binding": "SOLO_DB",
+      "database_name": "fairwind-intern-local-db",
+      "database_id": "00000000-0000-4000-8000-000000000004",
+      "remote": false,
+      "migrations_dir": "./migrations/solo",
+    },
+  ],
+  "ratelimits": [
+    {
+      "name": "SOLO_WRITE_LIMIT",
+      "namespace_id": "1301",
+      "simple": { "limit": 60, "period": 60 },
+    },
+  ],
+  "triggers": { "crons": ["17 3 * * *"] },
+}

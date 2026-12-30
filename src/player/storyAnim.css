@@ -1,0 +1,681 @@
+.story-anim-stage {
+  margin-top: 0.9rem;
+  border-radius: 0.65rem;
+  overflow: hidden;
+}
+
+.story-anim-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.story-anim-svg .scene-pop {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: scene-pop-in 420ms 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.story-anim-map .map-sheet {
+  transform-origin: center;
+  animation: map-unfold 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.story-anim-map .map-route-line {
+  stroke-dashoffset: 180;
+  animation: map-draw 950ms 220ms ease-out forwards;
+}
+
+.story-anim-map .pin-1 {
+  animation: pin-drop 380ms 260ms ease-out both;
+}
+
+.story-anim-map .pin-2 {
+  animation: pin-drop 380ms 520ms ease-out both;
+}
+
+.story-anim-map .pin-3 {
+  animation: pin-drop 380ms 780ms ease-out both;
+}
+
+.story-anim-map .map-badge {
+  transform-origin: 242px 30px;
+  animation: rank-pop 420ms 960ms ease-out both;
+}
+
+.story-anim-walk .walk-step {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: walk-footprint-step 2.4s ease-out infinite;
+}
+
+.story-anim-walk .walk-step-1 {
+  animation-delay: 0ms;
+}
+
+.story-anim-walk .walk-step-2 {
+  animation-delay: 340ms;
+}
+
+.story-anim-walk .walk-step-3 {
+  animation-delay: 680ms;
+}
+
+.story-anim-walk .walk-step-4 {
+  animation-delay: 1020ms;
+}
+
+.story-anim-walk .walk-step-5 {
+  animation-delay: 1360ms;
+}
+
+.story-anim-walk .walk-step-6 {
+  animation-delay: 1700ms;
+}
+
+.story-anim-walk .walk-clock-hand {
+  transform-origin: 226px 54px;
+  animation: clock-sweep 2.2s ease-in-out infinite;
+}
+
+.story-anim-workshop .ws-note {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: note-stick 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.story-anim-workshop .ws-note-1 {
+  animation-delay: 120ms;
+}
+
+.story-anim-workshop .ws-note-2 {
+  animation-delay: 300ms;
+}
+
+.story-anim-workshop .ws-note-3 {
+  animation-delay: 480ms;
+}
+
+.story-anim-workshop .ws-slide {
+  animation: slide-in-right 520ms 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.story-anim-readthrough .rt-highlight {
+  animation: highlight-pulse 1.6s ease-in-out infinite;
+}
+
+.story-anim-readthrough .rt-slide-card {
+  animation: slide-flip 2.4s ease-in-out infinite;
+}
+
+.story-anim-yakiniku .yk-meat {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: meat-sizzle 900ms ease-in-out infinite;
+}
+
+.story-anim-yakiniku .yk-meat-2 {
+  animation-delay: 240ms;
+}
+
+.story-anim-yakiniku .yk-meat-3 {
+  animation-delay: 480ms;
+}
+
+.story-anim-svg .yk-steam {
+  animation: steam-rise 1.8s ease-in-out infinite;
+}
+
+.story-anim-svg .yk-steam-2 {
+  animation-delay: 450ms;
+}
+
+.story-anim-svg .yk-steam-3 {
+  animation-delay: 900ms;
+}
+
+.story-anim-karaoke .kr-ball {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: mirror-glint 2.2s ease-in-out infinite;
+}
+
+.story-anim-karaoke .kr-beam {
+  transform-origin: 140px 30px;
+  animation: beam-sway 2.6s ease-in-out infinite;
+}
+
+.story-anim-karaoke .kr-mic {
+  transform-box: fill-box;
+  transform-origin: 25% 80%;
+  animation: mic-sway 1.4s ease-in-out infinite;
+}
+
+.story-anim-karaoke .kr-note {
+  animation: note-float 1.9s ease-in-out infinite;
+}
+
+.story-anim-karaoke .kr-note-2 {
+  animation-delay: 420ms;
+}
+
+.story-anim-karaoke .kr-note-3 {
+  animation-delay: 820ms;
+}
+
+.story-anim-drive .drv-cloud {
+  animation: cloud-drift 4.5s ease-in-out infinite alternate;
+}
+
+.story-anim-drive .drv-road {
+  animation: road-scroll 750ms linear infinite;
+}
+
+.story-anim-drive .drv-car {
+  animation: car-bounce 520ms ease-in-out infinite;
+}
+
+.story-anim-party .pt-cup-left {
+  transform-box: fill-box;
+  transform-origin: 50% 90%;
+  animation: cup-clink-left 1.6s ease-in-out infinite;
+}
+
+.story-anim-party .pt-cup-right {
+  transform-box: fill-box;
+  transform-origin: 50% 90%;
+  animation: cup-clink-right 1.6s ease-in-out infinite;
+}
+
+.story-anim-party .pt-cam-led {
+  animation: led-blink 850ms steps(2, start) infinite;
+}
+
+.story-anim-lecture .lec-code {
+  stroke-dasharray: 80;
+  stroke-dashoffset: 80;
+  animation: code-type 520ms ease-out forwards;
+}
+
+.story-anim-lecture .lec-code-1 {
+  animation-delay: 120ms;
+}
+
+.story-anim-lecture .lec-code-2 {
+  animation-delay: 320ms;
+}
+
+.story-anim-lecture .lec-code-3 {
+  animation-delay: 520ms;
+}
+
+.story-anim-lecture .lec-code-4 {
+  animation-delay: 720ms;
+}
+
+.story-anim-lecture .lec-clock-hand {
+  transform-origin: 224px 54px;
+  animation: clock-sweep 2.8s linear infinite;
+}
+
+.story-anim-english .eng-bubble-l {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: bubble-chat 2.2s ease-in-out infinite;
+}
+
+.story-anim-english .eng-bubble-r {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: bubble-chat 2.2s 700ms ease-in-out infinite;
+}
+
+.story-anim-sports .sp-ball[data-tone="good"] {
+  animation: ball-goal 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.story-anim-sports .sp-ball[data-tone="normal"] {
+  animation: ball-pass 1.6s ease-in-out infinite;
+}
+
+.story-anim-sports .sp-ball[data-tone="bad"] {
+  animation: ball-drift 1.8s ease-out forwards;
+}
+
+.story-anim-sports:has(> .sp-ball[data-tone="good"]) .sp-net {
+  transform-box: fill-box;
+  transform-origin: 0% 50%;
+  animation: net-ripple 600ms 1.05s ease-out both;
+}
+
+.story-anim-svg .ex-line {
+  stroke-dasharray: 90;
+  stroke-dashoffset: 90;
+  animation: code-type 540ms ease-out forwards;
+}
+
+.story-anim-svg .ex-line-1 {
+  animation-delay: 140ms;
+}
+
+.story-anim-svg .ex-line-2 {
+  animation-delay: 380ms;
+}
+
+.story-anim-svg .ex-line-3 {
+  animation-delay: 620ms;
+}
+
+.story-anim-examPrep .ex-pen,
+.story-anim-milestone-study .ms-st-pencil {
+  animation: pen-write 760ms ease-in-out infinite;
+}
+
+.story-anim-milestone-study .ms-st-stamp {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: stamp-slam 540ms 520ms cubic-bezier(0.18, 0.89, 0.32, 1.28) both;
+}
+
+.story-anim-milestone-preparation .ms-pr-bubble-1 {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: scene-pop-in 420ms 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.story-anim-milestone-preparation .ms-pr-bubble-2 {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: scene-pop-in 420ms 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.story-anim-milestone-meeting .ms-mt-star {
+  animation: star-twinkle 1.6s ease-in-out infinite;
+}
+
+.story-anim-milestone-meeting .ms-mt-star-2 {
+  animation-delay: 360ms;
+}
+
+.story-anim-milestone-meeting .ms-mt-star-3 {
+  animation-delay: 720ms;
+}
+
+.story-anim-milestone-meeting .ms-mt-star-4 {
+  animation-delay: 1.08s;
+}
+
+.story-anim-milestone-meeting .ms-mt-bus {
+  animation: bus-glide 2.2s ease-in-out infinite;
+}
+
+@keyframes scene-pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes map-unfold {
+  from {
+    opacity: 0;
+    transform: scaleX(0.45);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes map-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes pin-drop {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes walk-footprint-step {
+  0% {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+  10% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  18% {
+    opacity: 0.95;
+    transform: scale(1);
+  }
+  52% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  76% {
+    opacity: 0.16;
+    transform: scale(0.96);
+  }
+  88%,
+  100% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+}
+
+@keyframes clock-sweep {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes note-stick {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.84);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes highlight-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-flip {
+  0%,
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  45% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  55% {
+    transform: translateX(-8px);
+    opacity: 0.35;
+  }
+  65% {
+    transform: translateX(6px);
+    opacity: 0.85;
+  }
+}
+
+@keyframes meat-sizzle {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-1.8px) scale(1.03);
+  }
+}
+
+@keyframes steam-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  40% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes mirror-glint {
+  0%,
+  100% {
+    filter: brightness(1);
+    transform: scale(1);
+  }
+  50% {
+    filter: brightness(1.18);
+    transform: scale(1.05);
+  }
+}
+
+@keyframes beam-sway {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes mic-sway {
+  0%,
+  100% {
+    transform: rotate(-6deg);
+  }
+  50% {
+    transform: rotate(7deg);
+  }
+}
+
+@keyframes note-float {
+  0%,
+  100% {
+    transform: translateY(4px) rotate(-5deg);
+    opacity: 0.7;
+  }
+  50% {
+    transform: translateY(-9px) rotate(6deg);
+    opacity: 1;
+  }
+}
+
+@keyframes cloud-drift {
+  from {
+    transform: translateX(-8px);
+  }
+  to {
+    transform: translateX(10px);
+  }
+}
+
+@keyframes road-scroll {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: 32;
+  }
+}
+
+@keyframes car-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2.5px);
+  }
+}
+
+@keyframes cup-clink-left {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  45% {
+    transform: rotate(14deg) translateX(4px);
+  }
+}
+
+@keyframes cup-clink-right {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  45% {
+    transform: rotate(-14deg) translateX(-4px);
+  }
+}
+
+@keyframes led-blink {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.2;
+  }
+}
+
+@keyframes code-type {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes bubble-chat {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  45% {
+    transform: translateY(-4px) scale(1.04);
+  }
+}
+
+@keyframes ball-goal {
+  0% {
+    transform: translate(0, 0);
+  }
+  55% {
+    transform: translate(86px, -28px);
+  }
+  100% {
+    transform: translate(152px, -12px);
+  }
+}
+
+@keyframes ball-pass {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(76px, -10px);
+  }
+}
+
+@keyframes ball-drift {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(38px, 4px);
+  }
+}
+
+@keyframes net-ripple {
+  0%,
+  100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(1.05);
+  }
+}
+
+@keyframes pen-write {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate(-10px, 3px) rotate(-6deg);
+  }
+}
+
+@keyframes stamp-slam {
+  0% {
+    opacity: 0;
+    transform: scale(1.85) rotate(-18deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-8deg);
+  }
+}
+
+@keyframes star-twinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes bus-glide {
+  0%,
+  100% {
+    transform: translateX(-3px) translateY(0);
+  }
+  50% {
+    transform: translateX(6px) translateY(-2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story-anim-svg,
+  .story-anim-svg * {
+    animation: none !important;
+  }
+
+  .story-anim-svg .map-route-line,
+  .story-anim-svg .anim-draw,
+  .story-anim-svg .lec-code,
+  .story-anim-svg .ex-line {
+    stroke-dashoffset: 0 !important;
+  }
+
+  .story-anim-walk .walk-step {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

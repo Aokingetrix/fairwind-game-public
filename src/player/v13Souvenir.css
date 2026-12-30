@@ -1,0 +1,120 @@
+.v13-souvenir-dialog {
+  --souvenir-green: #1c533f;
+  --souvenir-ink: #17382c;
+  --souvenir-paper: #fafaf5;
+  --souvenir-line: #d8e0d5;
+  color: var(--souvenir-ink);
+  overflow-wrap: anywhere;
+}
+
+.v13-souvenir-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-block: 0.9rem 1.25rem;
+}
+
+.v13-souvenir-actions > *,
+.v13-souvenir-dialog-heading button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--souvenir-green);
+  border-radius: 0.55rem;
+  background: var(--souvenir-paper);
+  color: var(--souvenir-green);
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.v13-souvenir-actions > button:first-child {
+  background: var(--souvenir-green);
+  color: #fff;
+}
+
+.v13-souvenir-dialog :focus-visible {
+  outline: 3px solid #a87520;
+  outline-offset: 3px;
+}
+
+.v13-souvenir-dialog {
+  box-sizing: border-box;
+  width: min(31rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  overflow: auto;
+  padding: 1rem;
+  border: 1px solid var(--souvenir-line);
+  border-radius: 0.9rem;
+  background: var(--souvenir-paper);
+}
+
+.v13-souvenir-dialog::backdrop {
+  background: rgb(13 36 28 / 70%);
+}
+
+.v13-souvenir-dialog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.v13-souvenir-dialog-heading h2 {
+  font-size: 1.1rem;
+}
+
+.v13-souvenir-dialog-heading button {
+  flex-shrink: 0;
+}
+
+.v13-souvenir-dialog .v13-souvenir-actions {
+  margin-block: 0.6rem 0;
+}
+
+.v13-souvenir-card-print {
+  display: none;
+}
+
+@media screen and (max-width: 35rem) {
+  .v13-souvenir-actions > * {
+    flex: 1 0 auto;
+    max-width: 100%;
+  }
+}
+
+@page v13-souvenir-a4 {
+  size: A4 portrait;
+  margin: 12mm;
+}
+
+@media print {
+  body:has(> .v13-souvenir-card-print) > :not(.v13-souvenir-card-print) {
+    display: none !important;
+  }
+
+  html:has(.v13-souvenir-card-print),
+  body:has(> .v13-souvenir-card-print) {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .v13-souvenir-card-print {
+    page: v13-souvenir-a4;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .v13-souvenir-card-print {
+    display: block;
+  }
+
+  .v13-souvenir-card-print img {
+    display: block;
+    width: 100%;
+  }
+}

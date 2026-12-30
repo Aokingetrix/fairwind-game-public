@@ -1,0 +1,84 @@
+.cloud-panel {
+  box-sizing: border-box;
+  width: min(36rem, calc(100% - 1.5rem));
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  margin: auto;
+  padding: clamp(14px, 3vw, 24px);
+  white-space: normal;
+  color: var(--v13-ink);
+  border: 1px solid var(--v13-border);
+  border-top: 5px solid var(--v13-green);
+  border-radius: 16px;
+  background: var(--v13-paper);
+  font-size: var(--v13-card-copy-size);
+  line-height: 1.6;
+}
+.cloud-panel::backdrop {
+  background: rgb(12 36 31 / 55%);
+}
+.cloud-panel[open] {
+  display: grid;
+  gap: 0.75rem;
+}
+.cloud-heading,
+.cloud-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.cloud-panel :is(p, h2) {
+  margin: 0;
+}
+.cloud-panel h2 {
+  font-size: var(--v13-heading-size);
+  color: var(--v13-dark-green);
+}
+.cloud-panel button,
+.cloud-panel textarea {
+  padding: 0.5rem 0.75rem;
+  min-height: 44px;
+  border-radius: 10px;
+  font: inherit;
+  background: white;
+  color: var(--v13-green);
+  border: 1px solid var(--v13-border);
+}
+.cloud-panel button {
+  cursor: pointer;
+  font-weight: 700;
+}
+.cloud-panel button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.cloud-panel button:hover:not(:disabled) {
+  background: var(--v13-surface);
+}
+.cloud-actions button {
+  flex: 1 0 auto;
+}
+.cloud-panel .cloud-delete {
+  color: var(--v13-bad-ink);
+}
+.cloud-panel textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  resize: vertical;
+  font-size: 1rem;
+}
+.cloud-panel label {
+  font-weight: 700;
+}
+.cloud-panel [role="status"]:empty {
+  display: none;
+}
+.cloud-panel [role="status"] {
+  padding: 0.5rem;
+  background: var(--v13-surface);
+  border-radius: 8px;
+}
